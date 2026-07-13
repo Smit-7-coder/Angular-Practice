@@ -1,0 +1,15 @@
+<p>events works!</p>
+<input type="text" (input)="handleEvent($event.type)">
+<input type="text" (change)="handleEvent($event.type)"> 
+<button (click)="handleEvent($event.type)">Click Me</button>
+<select name="" (change)="handleEvent($event.type)" id="">
+    <option value="">IT</option>
+    <option value="">CE</option>
+    <option value="">CSE</option>
+</select>
+
+<input type="text" (blur)="handleEvent($event.type)"> 
+<input type="text" (focus)="handleEvent($event.type)"> 
+
+<div (mouseenter)="handleEvent($event.type)" class="container"></div>
+<div (mouseleave)="handleEvent($event.type)" class="container2"></div>
